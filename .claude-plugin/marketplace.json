@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "below-boil",
+  "description": "Below Boil's Claude Code plugin: memory notes for Claude on a Mac.",
+  "owner": {
+    "name": "Sedge Labs"
+  },
+  "plugins": [
+    {
+      "name": "below-boil",
+      "description": "Tells Claude Code when this Mac's memory is slow, before it starts subagents or heavy commands.",
+      "source": "./plugin"
+    }
+  ]
+}

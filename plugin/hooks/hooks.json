@@ -1,0 +1,39 @@
+{
+  "description": "Below Boil tells Claude how this Mac is doing",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent|Task|Workflow|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/belowboil.sh\" hook pretooluse",
+            "timeout": 130
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/belowboil.sh\" hook userpromptsubmit",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/belowboil.sh\" hook sessionstart",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
