@@ -7,6 +7,10 @@ does nothing elsewhere.
 It works without the Below Boil app. On its own it only advises: it never blocks or holds a tool call, and Claude
 decides what to do. That part is a shell script you can read, `plugin/bin/belowboil`.
 
+The plugin is the part Claude hears. The [Below Boil app](https://belowboil.com) is the part you see: a menu bar
+panel with your Mac's memory, your Claude sessions and their token use, and the controls for what Claude does when
+memory is slow. See [With the Below Boil app](#with-the-below-boil-app).
+
 ## Install
 
 ```bash
@@ -36,6 +40,21 @@ The swap rate comes from comparing two readings no more than two minutes apart. 
 spell goes by the pressure level alone. A single reading can call memory slow, so a short spike can produce a note.
 
 ## With the Below Boil app
+
+On its own the plugin can only tell Claude. With the [app](https://belowboil.com) installed you also get:
+
+- A menu bar panel: memory, CPU, temperature and fans at a glance, and which apps are using the most memory, with
+  Quit and Force Quit.
+- Your Claude Code sessions and their token use by day, priced at API list prices.
+- A choice of what Claude does when memory is slow: inform (what the plugin does now), hold heavy work until there
+  is room, or deny it.
+- Codex can be connected too, from the same Settings.
+- A Mac notification when memory stays slow.
+
+You don't need to reinstall anything. Once the app is in Applications, this plugin hands every call to it, and the
+app's Settings shows Claude Code as connected.
+
+### How the two work together
 
 When the app is installed, the plugin runs the command inside the app. While the app is running, Claude gets its
 reading (which names the app using the most memory) and follows the mode you chose in its Settings: inform, hold or
