@@ -7,7 +7,7 @@ does nothing elsewhere.
 It works without the Below Boil app. On its own it only advises: it never blocks or holds a tool call, and Claude
 decides what to do. That part is a shell script you can read, `plugin/bin/belowboil`.
 
-The plugin is the part Claude hears. The [Below Boil app](https://belowboil.com) is the part you see: a menu bar
+The plugin is the part Claude hears. The [Below Boil app](https://belowboil.com/?utm_source=github&utm_medium=readme&utm_campaign=plugin) is the part you see: a menu bar
 panel with your Mac's memory, your Claude sessions and their token use, and the controls for what Claude does when
 memory is slow. See [With the Below Boil app](#with-the-below-boil-app).
 
@@ -41,7 +41,7 @@ spell goes by the pressure level alone. A single reading can call memory slow, s
 
 ## With the Below Boil app
 
-On its own the plugin can only tell Claude. With the [app](https://belowboil.com) installed you also get:
+On its own the plugin can only tell Claude. With the [app](https://belowboil.com/?utm_source=github&utm_medium=readme&utm_campaign=plugin) installed you also get:
 
 - A menu bar panel: memory, CPU, temperature and fans at a glance, and which apps are using the most memory, with
   Quit and Force Quit.

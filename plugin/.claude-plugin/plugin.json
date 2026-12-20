@@ -1,6 +1,6 @@
 {
   "name": "below-boil",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Tells Claude Code when this Mac's memory is slow, so it can run heavy work one thing at a time. Works on its own and only advises. With the Below Boil app it can also hold or refuse heavy work.",
   "author": {
     "name": "Sedge Labs"
